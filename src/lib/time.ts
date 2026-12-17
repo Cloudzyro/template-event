@@ -1,7 +1,5 @@
-/** "13:15" becomes "1:15 PM". */
+/** "9:00" becomes "09:00": 24-hour times, as on a printed UK programme. */
 export function formatTime(hhmm: string): string {
   const [h, m] = hhmm.split(":").map(Number);
-  const suffix = h >= 12 ? "PM" : "AM";
-  const hour = h % 12 === 0 ? 12 : h % 12;
-  return `${hour}:${String(m).padStart(2, "0")} ${suffix}`;
+  return `${String(h).padStart(2, "0")}:${String(m).padStart(2, "0")}`;
 }

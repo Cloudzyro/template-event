@@ -12,7 +12,7 @@ A bold, fast conference website with an agenda, speaker pages, venue and travel,
 - Agenda grouped by day, with Build, Design and Lab tracks, times, rooms and speakers, plus a track filter (without JavaScript every session is shown)
 - Speakers grid and a page for every speaker (`/speakers/<name>/`) with bio and their sessions
 - Generated abstract speaker portraits and sponsor wordmarks as inline SVG, so there are no photos to license
-- Venue and travel: map placeholder that opens a map search, getting there by air, transit, bike and car, and hotels with booking codes
+- Venue and travel: map placeholder that opens a map search, getting there by train, tram, bike and air, and hotels with booking codes
 - Sponsors in three tiers, plus a "Become a sponsor" call to action
 - Ticket tiers with prices, features, sold-out state and links to your ticketing page
 - FAQ with accessible expand and collapse
@@ -48,7 +48,7 @@ It works with Formspree, Basin, a Supabase function or anything that accepts a f
 
 **Site address.** Set `SITE_URL` (or edit the fallback in `astro.config.mjs`) to your real domain so the sitemap, `robots.txt` and social previews use the right links.
 
-**Colors and fonts.** The color tokens (`--accent`, `--pink`, `--blue`, backgrounds) are at the top of [`src/styles/global.css`](./src/styles/global.css). Track colors are set per track in `event.ts`. Fonts are Space Grotesk, Inter and JetBrains Mono from Fontsource; swap the imports in `src/layouts/Base.astro` and the `--font-*` tokens to change them.
+**Colours and fonts.** The colour tokens (`--accent`, `--pink`, `--blue`, backgrounds) are at the top of [`src/styles/global.css`](./src/styles/global.css). Track colours are set per track in `event.ts`. Fonts are Space Grotesk, Inter and JetBrains Mono from Fontsource; swap the imports in `src/layouts/Base.astro` and the `--font-*` tokens to change them.
 
 **Images.** Speaker portraits and sponsor logos are generated in `src/lib/art.ts`. To use real sponsor logos, put files in `public/` and set `logo: "/your-logo.svg"` on the sponsor. Replace `public/og.png` (1200x630) with your own social preview image.
 

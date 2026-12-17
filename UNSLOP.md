@@ -20,20 +20,20 @@ Medium slop on a strong base (dark stage, lime brand, Space Grotesk, a printed a
 
 ## Direction
 
-- Product: a two-day Portland conference for people working between design and engineering
+- Product: a two-day Manchester conference for people working between design and engineering
 - Character: loud, practical, a little nerdy
-- World: a converted foundry hall on conference morning; lanyards, printed badges, stage light, the program booklet
-- Moments: the attendee badge on its lanyard in the hero, and the agenda's track colors
-- Signature: badge-print mono for dates, times, places and small labels, in sentence case like a printed program
+- World: a converted foundry hall on conference morning; lanyards, printed badges, stage light, the programme booklet
+- Moments: the attendee badge on its lanyard in the hero, and the agenda's track colours
+- Signature: badge-print mono for dates, times, places and small labels, in sentence case like a printed programme
 
 ## Changes
 
-- Color: orbs, grid and striped rows removed; featured ticket is a raised surface with a 1px lime hairline and no glow; lime kept for the year, primary actions, the countdown and the featured tier
+- Colour: orbs, grid and striped rows removed; featured ticket is a raised surface with a 1px lime hairline and no glow; lime kept for the year, primary actions, the countdown and the featured tier
 - Copy: date, city and days to go are one quiet mono line instead of pills; tagline without a period; no exclamation marks
 - Type: sentence-case mono labels with no tracking; the eyebrow dash removed; headings 500 to 600, stats and prices 500 with tabular figures; "2027" filled in lime instead of outlined
 - Details: buttons and tabs 10px, filters 8px, chips 6px; speaker portraits on flat deep tones, one shape each, purple swapped for an ember red
 - Layout: the marquee became a static topics row under the stats
-- Motion: no sway, no marquee, no hover lift; a small press scale on buttons and color changes on one easing curve
+- Motion: no sway, no marquee, no hover lift; a small press scale on buttons and colour changes on one easing curve
 
 screenshot-2: Agenda with day tabs, track filters and Day 1
 screenshot-3: Tickets
